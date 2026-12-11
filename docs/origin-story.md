@@ -33,7 +33,7 @@ browser control panel for it. Everything the board does — moving,
 anti-fall sensing, LEDs, arm/neck servos, display — is exposed as an MCP
 tool, controllable either locally over WebSocket or by a voice AI backend
 speaking the same protocol (for example, the author's own
-[Yana AI](https://github.com/yanacuti1121/Yana-AI) platform, via
+[Yana AI](https://github.com/Horonomos-laps/Yana-AI) platform, via
 `tools/yana-web/robot.js`).
 
 **Honest status:** `yana-wheelbot` is build-verified only — it compiles
@@ -99,10 +99,10 @@ If you have any ideas or suggestions, please open an Issue on this repository.
 
 ## Star History
 
-<a href="https://star-history.com/#yanacuti1121/yana-wheelbot&Date">
+<a href="https://star-history.com/#Horonomos-laps/yana-wheelbot&Date">
  <picture>
-   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=yanacuti1121/yana-wheelbot&type=Date&theme=dark" />
-   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=yanacuti1121/yana-wheelbot&type=Date" />
-   <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=yanacuti1121/yana-wheelbot&type=Date" />
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=Horonomos-laps/yana-wheelbot&type=Date&theme=dark" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=Horonomos-laps/yana-wheelbot&type=Date" />
+   <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=Horonomos-laps/yana-wheelbot&type=Date" />
  </picture>
 </a>

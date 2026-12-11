@@ -32,7 +32,7 @@ Yana Robot이라는 이름 아래 실제로 능동적으로 개발되고 있는 
 하는 모든 것 — 이동, 낙하 방지 센싱, LED, 팔/목 서보, 디스플레이 — 은 모두
 MCP 툴로 노출되어 있으며, 로컬에서 WebSocket으로 직접 제어하거나 동일한
 프로토콜을 구사하는 음성 AI 백엔드(예: 저자 본인의
-[Yana AI](https://github.com/yanacuti1121/Yana-AI) 플랫폼, `tools/yana-web/robot.js`
+[Yana AI](https://github.com/Horonomos-laps/Yana-AI) 플랫폼, `tools/yana-web/robot.js`
 경유)로 제어할 수 있습니다.
 
 **솔직한 현재 상태:** `yana-wheelbot`은 빌드 검증만 되어 있습니다 — 깔끔하게
@@ -105,10 +105,10 @@ XiaoZhi 프로젝트의 원본 저작권 표시를 보존하고 있습니다.
 
 ## Star History
 
-<a href="https://star-history.com/#yanacuti1121/yana-wheelbot&Date">
+<a href="https://star-history.com/#Horonomos-laps/yana-wheelbot&Date">
  <picture>
-   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=yanacuti1121/yana-wheelbot&type=Date&theme=dark" />
-   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=yanacuti1121/yana-wheelbot&type=Date" />
-   <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=yanacuti1121/yana-wheelbot&type=Date" />
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=Horonomos-laps/yana-wheelbot&type=Date&theme=dark" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=Horonomos-laps/yana-wheelbot&type=Date" />
+   <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=Horonomos-laps/yana-wheelbot&type=Date" />
  </picture>
 </a>
