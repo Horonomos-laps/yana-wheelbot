@@ -32,7 +32,7 @@ làm từ đầu, cùng **[`apps/controller-web`](../apps/controller-web)**, b�
 điều khiển web cho nó. Mọi thứ board này làm — di chuyển, cảm biến chống
 rơi, LED, servo tay/cổ, màn hình — đều được expose thành MCP tool, điều
 khiển được cục bộ qua WebSocket hoặc bởi một backend voice AI nói cùng giao
-thức (ví dụ nền tảng [Yana AI](https://github.com/yanacuti1121/Yana-AI) của
+thức (ví dụ nền tảng [Yana AI](https://github.com/Horonomos-laps/Yana-AI) của
 tác giả, qua `tools/yana-web/robot.js`).
 
 **Trạng thái thật:** `yana-wheelbot` mới chỉ build-verified — compile sạch,
@@ -98,10 +98,10 @@ Nếu anh có ý tưởng hay đề xuất gì, hãy mở Issue trên repo này.
 
 ## Star History
 
-<a href="https://star-history.com/#yanacuti1121/yana-wheelbot&Date">
+<a href="https://star-history.com/#Horonomos-laps/yana-wheelbot&Date">
  <picture>
-   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=yanacuti1121/yana-wheelbot&type=Date&theme=dark" />
-   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=yanacuti1121/yana-wheelbot&type=Date" />
-   <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=yanacuti1121/yana-wheelbot&type=Date" />
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=Horonomos-laps/yana-wheelbot&type=Date&theme=dark" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=Horonomos-laps/yana-wheelbot&type=Date" />
+   <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=Horonomos-laps/yana-wheelbot&type=Date" />
  </picture>
 </a>
