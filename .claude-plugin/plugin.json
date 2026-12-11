@@ -61,9 +61,8 @@
     }
   },
   "install": {
-    "type": "zip",
-    "source": "https://github.com/yanacuti1121/yana-ai/releases/latest/download/yana-ai-latest.zip",
-    "target": ".claude/",
+    "type": "command",
+    "command": "pip install yana-ai && yana-ai install",
     "post_install": "bash .claude/tests/hooks/run-hook-tests.sh"
   },
   "contents": {
